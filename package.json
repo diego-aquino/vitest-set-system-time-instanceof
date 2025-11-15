@@ -1,0 +1,13 @@
+{
+  "name": "vitest-set-system-time-instanceof",
+  "version": "0.0.0",
+  "private": false,
+  "scripts": {
+    "test": "vitest",
+    "types:check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.9"
+  }
+}
